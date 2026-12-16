@@ -92,3 +92,10 @@ O gerador de PWA também atualiza `versao.json` e `consulta.html`. O CI verifica
 Consulta com até 150 candidaturas por página no celular e desktop, intervalo visível dos resultados e ranking com até 150 perfis. Todos os registros continuam acessíveis pela paginação e filtros.
 
 Filtros adicionais: faixa etária, disponibilidade de bens/redes, ausência de votação estadual e faixa de votos no recorte. A busca combina palavras em qualquer ordem e inclui ocupação e escolaridade. Idade e ocupação passam a aparecer diretamente nos resultados. O usuário pode escolher 50, 100 ou 150 registros por página; links preservam esses controles. Não foram inventados candidatos ou acrescentadas estimativas à base de 595 registros.
+
+
+## Licença do código
+
+O código original deste projeto é disponibilizado sob a [licença MIT](LICENSE). A licença não se aplica às bases ou aos registros do TSE, a fotografias, símbolos, marcas, dependências ou outros materiais de terceiros. Consulte a seção de dados e metodologia para origem e contexto; a referência a uma fonte não concede direitos sobre o conteúdo dela.
+
+Fontes dos dados eleitorais: Tribunal Superior Eleitoral (TSE), [Candidatos 2026](https://dadosabertos.tse.jus.br/dataset/candidatos-2026) e [Resultados 2026](https://dadosabertos.tse.jus.br/dataset/resultados-2026). A fonte territorial do IBGE é registrada separadamente em [data/proveniencia.json](data/proveniencia.json).
